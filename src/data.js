@@ -1,0 +1,68 @@
+const products = [
+  {
+    id: 1,
+    name: "Everyday Backpack",
+    price: 1299,
+    category: "Bags",
+    image: "https://images.unsplash.com/photo-1553062407-98eeb64c6a62?w=700",
+    description: "A comfortable backpack for college, office and short trips.",
+  },
+  {
+    id: 2,
+    name: "Wireless Headphones",
+    price: 1899,
+    category: "Electronics",
+    image: "https://images.unsplash.com/photo-1505740420928-5e560c06d30e?w=700",
+    description: "Enjoy music and calls with comfortable wireless headphones.",
+  },
+  {
+    id: 3,
+    name: "Classic Wrist Watch",
+    price: 999,
+    category: "Accessories",
+    image: "https://images.unsplash.com/photo-1523275335684-37898b6baf30?w=700",
+    description: "A simple everyday watch with a clean design.",
+  },
+  {
+    id: 4,
+    name: "Sports Shoes",
+    price: 1599,
+    category: "Footwear",
+    image: "https://images.unsplash.com/photo-1542291026-7eec264c27ff?w=700",
+    description: "Lightweight shoes for walking and everyday use.",
+  },
+  {
+    id: 5,
+    name: "Steel Water Bottle",
+    price: 399,
+    category: "Home",
+    image: "https://images.unsplash.com/photo-1602143407151-7111542de6e8?w=700",
+    description: "A reusable bottle for work, college and travel.",
+  },
+  {
+    id: 6,
+    name: "Study Desk Lamp",
+    price: 749,
+    category: "Home",
+    image: "https://images.unsplash.com/photo-1507473885765-e6ed057f782c?w=700",
+    description: "A neat desk lamp for reading, studying and working.",
+  },
+  {
+    id: 7,
+    name: "Casual Sunglasses",
+    price: 599,
+    category: "Accessories",
+    image: "https://images.unsplash.com/photo-1511499767150-a48a237f0083?w=700",
+    description: "Simple sunglasses for everyday use.",
+  },
+  {
+    id: 8,
+    name: "Travel Pouch",
+    price: 449,
+    category: "Bags",
+    image: "https://images.unsplash.com/photo-1622560480654-d96214fdc887?w=700",
+    description: "A handy pouch to keep travel essentials organised.",
+  },
+];
+
+export default products;
